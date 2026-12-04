@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Muse Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a href="#home" class="logo">MUSE</a>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#artists">Artists</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <svg class="star" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M12 0 C12 7 17 12 24 12 C17 12 12 17 12 24 C12 17 7 12 0 12 C7 12 12 7 12 0 Z"
+          />
+        </svg>
+        <h1>ART<br />INSPIRES</h1>
+        <p class="subtitle">And time remembers.</p>
+        <a href="#about" class="btn">Explore →</a>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-content">
+          <h2>MUSE</h2>
+
+          <p>
+            MUSE was born from a simple truth: art inspires, and time remembers.
+            More than just a digital gallery, this space was created to slow
+            down the gaze, inviting you to contemplate the lights, shadows, and
+            emotions of great masterpieces of classical painting.
+          </p>
+
+          <p>
+            In the Artists section, you'll discover the essence and legacy of
+            six extraordinary masters, selected for their impeccable techniques
+            and the profound impact they've had on art history.
+          </p>
+
+          <p>
+            In the Gallery, you'll explore an exclusive collection featuring
+            three iconic works by each artist — a total of eighteen essential
+            paintings that allow you to appreciate the pinnacle of their talents
+            and find your own inspiration.
+          </p>
+        </div>
+      </section>
+
+      <section class="artists" id="artists">
+        <h2>ARTISTS</h2>
+
+        <div class="artists-grid">
+          <article class="artist">
+            <div class="artist-photo">
+              <img
+                src="assets/artists/rembrandt.webp"
+                alt="Portrait of Rembrandt van Rijn"
+              />
+              <p class="artist-desc">
+                Poet of golden light and human emotion, capturing timeless
+                introspection in every brushstroke.
+              </p>
+            </div>
+            <h3>Rembrandt van Rijn</h3>
+            <span class="dates">(1606 &#45; 1669)</span>
+          </article>
+
+          <article class="artist">
+            <div class="artist-photo">
+              <img
+                src="assets/artists/caravaggio.webp"
+                alt="Portrait of Caravaggio"
+              />
+              <p class="artist-desc">
+                Revolutionary master of chiaroscuro, bringing figures out of
+                deep shadow with raw dramatic realism.
+              </p>
+            </div>
+            <h3>Caravaggio</h3>
+            <span class="dates">(1571 &#45; 1610)</span>
+          </article>
+
+          <article class="artist">
+            <div class="artist-photo">
+              <img
+                src="assets/artists/artemisia.webp"
+                alt="Self-portrait of Artemisia Gentileschi"
+              />
+              <p class="artist-desc">
+                Fierce Baroque icon celebrated for theatrical lighting,
+                technical mastery, and powerful storytelling.
+              </p>
+            </div>
+            <h3>Artemisia Gentileschi</h3>
+            <span class="dates">(1593 &#8211; c. 1654)</span>
+          </article>
+
+          <article class="artist">
+            <div class="artist-photo">
+              <img
+                src="assets/artists/moreau.webp"
+                alt="Portrait of Gustave Moreau"
+              />
+              <p class="artist-desc">
+                Visionary of Symbolism, crafting dreamlike mythological worlds
+                bathed in gold and mastery.
+              </p>
+            </div>
+            <h3>Gustave Moreau</h3>
+            <span class="dates">(1826 &#45; 1898)</span>
+          </article>
+
+          <article class="artist">
+            <div class="artist-photo">
+              <img
+                src="assets/artists/bouguereau.webp"
+                alt="Portrait of William-Adolphe Bouguereau"
+              />
+              <p class="artist-desc">
+                Pinnacle of French academic realism, famed for ethereal beauty
+                and lifelike delicacy.
+              </p>
+            </div>
+            <h3>William-Adolphe Bouguereau</h3>
+            <span class="dates">(1825 &#45; 1905)</span>
+          </article>
+
+          <article class="artist">
+            <div class="artist-photo">
+              <img
+                src="assets/artists/sargent.webp"
+                alt="Portrait of John Singer Sargent"
+              />
+              <p class="artist-desc">
+                Virtuoso portraitist known for fluid brushwork, aristocratic
+                elegance, and quiet sophistication.
+              </p>
+            </div>
+            <h3>John Singer Sargent</h3>
+            <span class="dates">(1856 &#45; 1925)</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <h2>GALLERY</h2>
+
+        <div class="gallery-artist">
+          <h3>Rembrandt van Rijn</h3>
+          <p class="artist-style">
+            Baroque &#8211; Dutch Golden Age (1606 &#45; 1669)
+          </p>
+
+          <div class="works">
+            <figure class="work" style="--ratio: 0.76">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/rembrandt-prodigal-son.webp"
+                  alt="The Return of the Prodigal Son by Rembrandt"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">The Return of the Prodigal Son</span>
+                <span class="work-date">(1669)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.8">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/rembrandt-sea-of-galilee.webp"
+                  alt="The Storm on the Sea of Galilee by Rembrandt"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">The Storm on the Sea of Galilee</span>
+                <span class="work-date">(1633)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 1.22">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/rembrandt-the-night-watch.webp"
+                  alt="The Night Watch by Rembrandt"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">The Night Watch</span>
+                <span class="work-date">(1642)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery-artist">
+          <h3>Caravaggio</h3>
+          <p class="artist-style">
+            Baroque &#8211; Italian Baroque (c. 1590 &#45; 1610)
+          </p>
+
+          <div class="works">
+            <figure class="work" style="--ratio: 1.5">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/caravaggio-narcissus.webp"
+                  alt="Narcissus by Caravaggio"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Narcissus</span>
+                <span class="work-date">(c. 1597&#8211;1599)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.97">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/caravaggio-calling-saint-matthew.webp"
+                  alt="The Calling of Saint Matthew by Caravaggio"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">The Calling of Saint Matthew</span>
+                <span class="work-date">(1599&#8211;1600)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 1.35">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/caravaggio-judith.webp"
+                  alt="Judith Beheading Holofernes by Caravaggio"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Judith Beheading Holofernes</span>
+                <span class="work-date">(1598)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery-artist">
+          <h3>Artemisia Gentileschi</h3>
+          <p class="artist-style">
+            Baroque &#8211; Italian Baroque (1593 &#45; c. 1654)
+          </p>
+
+          <div class="works">
+            <figure class="work" style="--ratio: 0.82">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/artemisia-judith.webp"
+                  alt="Judith Slaying Holofernes by Artemisia"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Judith Slaying Holofernes</span>
+                <span class="work-date">(c. 1612&#8211;1620)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.74">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/artemisia-la-pittura.webp"
+                  alt="Self-Portrait as the Allegory of Painting by Artemisia"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title"
+                  >Self-Portrait as the Allegory of Painting</span
+                >
+                <span class="work-date">(1638&#8211;1639)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.7">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/artemisia-susanna.webp"
+                  alt="Susanna and the Elders by Artemisia"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Susanna and the Elders</span>
+                <span class="work-date">(1610)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery-artist">
+          <h3>Gustave Moreau</h3>
+          <p class="artist-style">
+            Symbolism &#8211; French Symbolism (1826 &#45; 1898)
+          </p>
+
+          <div class="works">
+            <figure class="work" style="--ratio: 0.67">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/gustave-apparition.webp"
+                  alt="The Apparition by Gustave Moreau"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">The Apparition</span>
+                <span class="work-date">(1876)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.55">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/gustave-jupiter-and-semele.png"
+                  alt="Jupiter and Semele by Gustave Moreau"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Jupiter and Semele</span>
+                <span class="work-date">(1894&#8211;1895)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.51">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/gustave-oedipus.png"
+                  alt="Oedipus and the Sphinx by Gustave Moreau"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Oedipus and the Sphinx</span>
+                <span class="work-date">(1864)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery-artist">
+          <h3>William-Adolphe Bouguereau</h3>
+          <p class="artist-style">
+            Academic Art &#8211; French Academicism (1825 &#45; 1905)
+          </p>
+
+          <div class="works">
+            <figure class="work" style="--ratio: 0.45">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/bouguereau-la-jeune.webp"
+                  alt="La Jeune Bergère by William-Adolphe"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">La Jeune Bergère</span>
+                <span class="work-date">(1885)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.68">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/bouguereau-nymphs-and-satyr.png"
+                  alt="Nymphs and Satyr by William-Adolphe"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Nymphs and Satyr</span>
+                <span class="work-date">(1873)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 1.25">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/bouguereau-premier-deuil.webp"
+                  alt="Premier Deuil by William-Adolphe"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Premier Deuil </span>
+                <span class="work-date">(1888)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="gallery-artist">
+          <h3>John Singer Sargent</h3>
+          <p class="artist-style">
+            Realism &#8211; Portraiture (1856 &#45; 1925)
+          </p>
+
+          <div class="works">
+            <figure class="work" style="--ratio: 0.79">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/sargent-gertrude-vernon.webp"
+                  alt="Gertrude Vernon, Lady Agnew of Lochnaw by John Singer Sargent"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title"
+                  >Gertrude Vernon, Lady Agnew of Lochnaw</span
+                >
+                <span class="work-date">(1892)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.88">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/sargent-lily-lily.webp"
+                  alt="Carnation, Lily, Lily, Rose by John Singer Sargent"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Carnation, Lily, Lily, Rose</span>
+                <span class="work-date">(1885&#8211;1886)</span>
+              </figcaption>
+            </figure>
+
+            <figure class="work" style="--ratio: 0.51">
+              <div class="work-frame">
+                <img
+                  src="assets/paintings/sargent-madame-x.webp"
+                  alt="Portrait of Madame X by John Singer Sargent"
+                />
+              </div>
+              <figcaption>
+                <span class="work-title">Portrait of Madame X</span>
+                <span class="work-date">(1884)</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
