@@ -67,12 +67,14 @@ https://github.com/user-attachments/assets/aab922f2-bbe2-4612-b083-e68a8b1f6e9c
 
 ### 🖿 Project structure
 
+```
 muse-gallery/
 ├── assets/
 ├── index.html
 ├── style.css
 ├── script.js
 └── README.md
+```
 
 ---
 
